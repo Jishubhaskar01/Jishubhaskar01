@@ -62,7 +62,7 @@ src="https://img.shields.io/github/followers/jishubhaskar01?logo=github&style=fo
 
 <img align="center" alt="runner" width="100%" src="https://raw.githubusercontent.com/Sutil/Sutil/2b2fad3bf54522bb30c8c170591fc68ff51b69e6/github-contribution-grid-snake2.svg">
 
-<h3 align="center">Top Repositories</h3>
+### Top Repositories
 
 <p align="center">
   <a href="https://github.com/jishubhaskar01/AI_Coach">

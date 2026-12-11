@@ -6,7 +6,7 @@
 </p>
 <img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/218265814-3084a4ba-809c-4135-afc0-8685d0f634b3.gif">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=jishubhaskar00-afk&label=Profile%20views&color=0e75b6&style=flat" alt="jishubhaskar00-afk" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=Jishubhaskar01&label=Profile%20views&color=0e75b6&style=flat" alt="Jishubhaskar01" /> </p>
 
 - 🌱 I’m currently learning **python**
 
@@ -52,8 +52,8 @@
 <td><a href="https://tailwindcss.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" width="40" height="40"/></a></td>
 </tr></table>
 
-![](https://github-readme-stats.shion.dev/api?username=jishubhaskar00-afk&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=jishubhaskar00-afk&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api?username=Jishubhaskar01&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=Jishubhaskar01&theme=dark&hide_border=false)<br/>
 
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=jishubhaskar00-afk&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Jishubhaskar01&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 <img align="center" alt="runner" width="100%" src="https://raw.githubusercontent.com/Sutil/Sutil/2b2fad3bf54522bb30c8c170591fc68ff51b69e6/github-contribution-grid-snake2.svg">

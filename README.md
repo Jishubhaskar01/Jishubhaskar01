@@ -8,6 +8,9 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=Jishubhaskar00-afk&label=Profile%20views&color=0e75b6&style=flat" alt="Jishubhaskar00-afk" /> </p>
 
+<a href="https://www.github.com/jishubhaskar01" target="_blank" rel="noreferrer"><img
+src="https://img.shields.io/github/followers/jishubhaskar01?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" /></a>
+
 - 🌱 I’m currently learning **python**
 
 <h2 align="left">🔸 About Me</h2>
@@ -56,10 +59,6 @@
 ![](https://streak-stats.demolab.com/?user=Jishubhaskar01&theme=dark&hide_border=false)<br/>
 
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Jishubhaskar01&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-<b>Top Repositories</b>
-
-<div width="100%" align="center"><a href="https://github.com/jishubhaskar01/AI_Coach" align="left"><img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=jishubhaskar01&repo=AI_Coach&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a><a href="https://github.com/jishubhaskar01/JA-Restaurant-website" align="right"><img align="right" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=jishubhaskar01&repo=JA-Restaurant-website&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a></div><br /><br /><br /><br /><br /><br /><br />
 
 <img align="center" alt="runner" width="100%" src="https://raw.githubusercontent.com/Sutil/Sutil/2b2fad3bf54522bb30c8c170591fc68ff51b69e6/github-contribution-grid-snake2.svg">
 

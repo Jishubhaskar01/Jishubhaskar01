@@ -64,11 +64,29 @@ src="https://img.shields.io/github/followers/jishubhaskar01?logo=github&style=fo
 
 ### Top Repositories
 
-<p align="center">
-  <a href="https://github.com/jishubhaskar01/AI_Coach">
-    <img width="48%" alt="AI_Coach" src="https://github-readme-stats.vercel.app/api/pin/?username=jishubhaskar01&repo=AI_Coach&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" />
-  </a>
-  <a href="https://github.com/jishubhaskar01/JA-Restaurant-website">
-    <img width="48%" alt="JA-Restaurant-website" src="https://github-readme-stats.vercel.app/api/pin/?username=jishubhaskar01&repo=JA-Restaurant-website&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" />
-  </a>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎯 <a href="https://github.com/jishubhaskar01/AI_Coach">AI Coach</a></h3>
+      <p><strong>Multi-Agent AI Interview, Voice Coaching, Coding & Career Preparation Platform</strong></p>
+      <p>Adaptive technical interviews · Real-time LiveKit + Sarvam voice rooms · Judge0 coding arena · ATS resume analyzer · Personalized career roadmaps</p>
+      <p>
+        <img src="https://img.shields.io/github/languages/top/jishubhaskar01/AI_Coach?style=flat-square&color=0891b2" alt="Top Language" />
+      </p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=py,ts,react,nextjs&perline=6" alt="AI Coach Stack" height="32" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🍽️ <a href="https://github.com/jishubhaskar01/JA-Restaurant-website">JA Restaurant</a></h3>
+      <p><strong>Online Food Ordering & Restaurant Management System</strong></p>
+      <p>Full-stack food ordering & management web app with PWA (Service Worker) support and JSON database.</p>
+      <p>
+        <img src="https://img.shields.io/github/languages/top/jishubhaskar01/JA-Restaurant-website?style=flat-square&color=0891b2" alt="Top Language" />
+      </p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=js,nodejs,express,html,css&perline=6" alt="JA Restaurant Stack" height="32" />
+      </p>
+    </td>
+  </tr>
+</table>

@@ -79,13 +79,13 @@ src="https://img.shields.io/github/followers/jishubhaskar01?logo=github&style=fo
     </td>
     <td width="50%" valign="top">
       <h3>🍽️ <a href="https://github.com/jishubhaskar01/JA-Restaurant-website">JA Restaurant</a></h3>
-      <p><strong>Online Food Ordering & Restaurant Management System</strong></p>
-      <p>Full-stack food ordering & management web app with PWA (Service Worker) support and JSON database.</p>
+      <p><strong>Responsive Restaurant & Online Food Ordering Website</strong></p>
+      <p>Static restaurant & food ordering web app featuring a multi-section landing page, dish search, category filters, and a localStorage cart.</p>
       <p>
         <img src="https://img.shields.io/github/languages/top/jishubhaskar01/JA-Restaurant-website?style=flat-square&color=0891b2" alt="Top Language" />
       </p>
       <p>
-        <img src="https://skillicons.dev/icons?i=js,nodejs,express,html,css&perline=6" alt="JA Restaurant Stack" height="32" />
+        <img src="https://skillicons.dev/icons?i=html,css,js&perline=6" alt="JA Restaurant Stack" height="32" />
       </p>
     </td>
   </tr>
